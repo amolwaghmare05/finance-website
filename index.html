@@ -3,9 +3,9 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Ciro Finance - Master Your Finances</title>
-    <meta name="description" content="Track expenses, set budgets, and achieve your financial goals with Ciro Finance. Free to start, powerful features for personal finance management.">
-    <meta name="keywords" content="personal finance, expense tracker, budget app, financial goals, Ciro Finance">
+    <title>Ciro Finance - Professional Personal Finance Management</title>
+    <meta name="description" content="Transform your financial future with Ciro Finance. Intelligent expense tracking, advanced budgeting tools, and goal-based planning. Trusted by thousands worldwide.">
+    <meta name="keywords" content="personal finance, expense tracker, budget app, financial goals, Ciro Finance, money management, financial planning">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
@@ -35,57 +35,103 @@
             position: fixed;
             top: 0;
             width: 100%;
-            background: rgba(30, 58, 138, 0.95);
+            background: rgba(255, 255, 255, 0.98);
             backdrop-filter: blur(10px);
+            box-shadow: 0 2px 20px rgba(0, 0, 0, 0.08);
             z-index: 1000;
             transition: all 0.3s ease;
+        }
+
+        header.scrolled {
+            box-shadow: 0 2px 30px rgba(0, 0, 0, 0.12);
         }
 
         nav {
             display: flex;
             justify-content: space-between;
             align-items: center;
-            padding: 1rem 0;
+            padding: 1.2rem 0;
         }
 
         .logo {
+            color: #0F172A;
+            font-size: 1.6rem;
+            font-weight: 800;
+            letter-spacing: -0.5px;
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+        }
+
+        .logo-icon {
+            width: 32px;
+            height: 32px;
+            background: linear-gradient(135deg, #3B82F6 0%, #1E3A8A 100%);
+            border-radius: 8px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
             color: white;
-            font-size: 1.5rem;
-            font-weight: 700;
+            font-size: 1.2rem;
         }
 
         .nav-links {
             display: flex;
             list-style: none;
+            align-items: center;
+            gap: 0.5rem;
         }
 
         .nav-links li {
-            margin-left: 2rem;
+            margin: 0;
         }
 
         .nav-links a {
-            color: white;
+            color: #475569;
             text-decoration: none;
-            font-weight: 500;
-            transition: color 0.3s ease;
+            font-weight: 600;
+            padding: 0.6rem 1rem;
+            border-radius: 8px;
+            transition: all 0.3s ease;
+            font-size: 0.95rem;
         }
 
         .nav-links a:hover {
             color: #3B82F6;
+            background: #F1F5F9;
+        }
+
+        .nav-cta {
+            margin-left: 1rem;
+        }
+
+        .nav-cta .login-btn {
+            color: #3B82F6;
+            background: transparent;
+            border: 2px solid #3B82F6;
+            padding: 0.6rem 1.5rem;
+            border-radius: 8px;
+            font-weight: 600;
+            transition: all 0.3s ease;
+        }
+
+        .nav-cta .login-btn:hover {
+            background: #3B82F6;
+            color: white;
         }
 
         .mobile-menu-toggle {
             display: none;
-            color: white;
+            color: #0F172A;
             font-size: 1.5rem;
             cursor: pointer;
         }
 
         /* Hero */
         .hero {
-            background: linear-gradient(135deg, #1E3A8A 0%, #3B82F6 100%);
+            background: linear-gradient(135deg, #0F172A 0%, #1E3A8A 50%, #3B82F6 100%);
             color: white;
-            padding: 120px 0 80px;
+            padding: 140px 0 100px;
             text-align: center;
             position: relative;
             overflow: hidden;
@@ -108,42 +154,113 @@
         }
 
         .hero h1 {
-            font-size: 3rem;
-            font-weight: 700;
-            margin-bottom: 1rem;
+            font-size: 3.5rem;
+            font-weight: 800;
+            margin-bottom: 1.5rem;
+            line-height: 1.2;
             text-shadow: 0 2px 4px rgba(0,0,0,0.3);
+            letter-spacing: -1px;
         }
 
         .hero p {
-            font-size: 1.25rem;
-            margin-bottom: 2rem;
-            opacity: 0.9;
+            font-size: 1.35rem;
+            margin-bottom: 2.5rem;
+            opacity: 0.95;
+            max-width: 600px;
+            margin-left: auto;
+            margin-right: auto;
+            line-height: 1.6;
+        }
+
+        .hero-stats {
+            display: flex;
+            justify-content: center;
+            gap: 3rem;
+            margin-top: 3rem;
+            flex-wrap: wrap;
+        }
+
+        .stat-item {
+            text-align: center;
+        }
+
+        .stat-number {
+            font-size: 2.5rem;
+            font-weight: 700;
+            display: block;
+            color: #10B981;
+        }
+
+        .stat-label {
+            font-size: 0.9rem;
+            opacity: 0.8;
         }
 
         .cta-button {
             display: inline-block;
             background: #10B981;
             color: white;
-            padding: 1rem 2rem;
-            border-radius: 50px;
+            padding: 1.2rem 2.5rem;
+            border-radius: 12px;
             text-decoration: none;
-            font-weight: 600;
+            font-weight: 700;
             font-size: 1.1rem;
             transition: all 0.3s ease;
-            box-shadow: 0 4px 15px rgba(16, 185, 129, 0.3);
+            box-shadow: 0 10px 30px rgba(16, 185, 129, 0.4);
+            position: relative;
+            overflow: hidden;
+        }
+
+        .cta-button::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: -100%;
+            width: 100%;
+            height: 100%;
+            background: linear-gradient(90deg, transparent, rgba(255,255,255,0.3), transparent);
+            transition: left 0.5s;
+        }
+
+        .cta-button:hover::before {
+            left: 100%;
         }
 
         .cta-button:hover {
-            transform: translateY(-2px);
-            box-shadow: 0 6px 20px rgba(16, 185, 129, 0.4);
+            transform: translateY(-3px);
+            box-shadow: 0 15px 40px rgba(16, 185, 129, 0.5);
+            background: #059669;
         }
 
         .hero-image {
             margin-top: 3rem;
-            max-width: 800px;
+            max-width: 900px;
             width: 100%;
-            border-radius: 10px;
-            box-shadow: 0 10px 30px rgba(0,0,0,0.3);
+            border-radius: 16px;
+            box-shadow: 0 20px 60px rgba(0,0,0,0.4);
+            border: 3px solid rgba(255,255,255,0.1);
+        }
+
+        .trust-badges {
+            margin-top: 4rem;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            gap: 3rem;
+            flex-wrap: wrap;
+            opacity: 0.9;
+        }
+
+        .trust-badge {
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+            font-size: 0.9rem;
+        }
+
+        .trust-badge i {
+            color: #10B981;
+            font-size: 1.2rem;
         }
 
         /* Features */
@@ -167,28 +284,152 @@
 
         .feature-card {
             background: white;
-            padding: 2rem;
-            border-radius: 10px;
+            padding: 2.5rem;
+            border-radius: 16px;
             text-align: center;
-            box-shadow: 0 4px 15px rgba(0,0,0,0.1);
-            transition: all 0.3s ease;
+            box-shadow: 0 4px 20px rgba(0,0,0,0.08);
+            transition: all 0.4s ease;
+            border: 1px solid #E2E8F0;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .feature-card::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 4px;
+            background: linear-gradient(90deg, #3B82F6, #10B981);
+            transform: scaleX(0);
+            transition: transform 0.4s ease;
+        }
+
+        .feature-card:hover::before {
+            transform: scaleX(1);
         }
 
         .feature-card:hover {
-            transform: translateY(-5px);
-            box-shadow: 0 8px 25px rgba(0,0,0,0.15);
+            transform: translateY(-8px);
+            box-shadow: 0 12px 40px rgba(59, 130, 246, 0.2);
+            border-color: #3B82F6;
         }
 
         .feature-icon {
-            font-size: 3rem;
-            color: #3B82F6;
-            margin-bottom: 1rem;
+            font-size: 3.5rem;
+            background: linear-gradient(135deg, #3B82F6, #10B981);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+            margin-bottom: 1.5rem;
         }
 
         .feature-card h3 {
-            font-size: 1.25rem;
+            font-size: 1.4rem;
             margin-bottom: 1rem;
-            color: #1E3A8A;
+            color: #0F172A;
+            font-weight: 700;
+        }
+
+        .feature-card p {
+            color: #64748B;
+            line-height: 1.7;
+        }
+
+        /* Contact Section */
+        .contact {
+            padding: 80px 0;
+            background: linear-gradient(135deg, #0F172A 0%, #1E3A8A 100%);
+            color: white;
+        }
+
+        .contact h2 {
+            text-align: center;
+            font-size: 2.5rem;
+            margin-bottom: 1rem;
+            color: white;
+        }
+
+        .contact-subtitle {
+            text-align: center;
+            font-size: 1.2rem;
+            margin-bottom: 3rem;
+            opacity: 0.9;
+        }
+
+        .contact-container {
+            max-width: 600px;
+            margin: 0 auto;
+            background: rgba(255,255,255,0.1);
+            backdrop-filter: blur(10px);
+            padding: 3rem;
+            border-radius: 16px;
+            border: 1px solid rgba(255,255,255,0.2);
+        }
+
+        .contact-form {
+            display: flex;
+            flex-direction: column;
+            gap: 1.5rem;
+        }
+
+        .form-group {
+            display: flex;
+            flex-direction: column;
+        }
+
+        .form-group label {
+            margin-bottom: 0.5rem;
+            font-weight: 600;
+            font-size: 0.95rem;
+        }
+
+        .form-group input,
+        .form-group textarea {
+            padding: 1rem;
+            border: 2px solid rgba(255,255,255,0.3);
+            border-radius: 8px;
+            font-size: 1rem;
+            font-family: 'Inter', sans-serif;
+            background: rgba(255,255,255,0.1);
+            color: white;
+            transition: all 0.3s ease;
+        }
+
+        .form-group input::placeholder,
+        .form-group textarea::placeholder {
+            color: rgba(255,255,255,0.6);
+        }
+
+        .form-group input:focus,
+        .form-group textarea:focus {
+            outline: none;
+            border-color: #10B981;
+            background: rgba(255,255,255,0.15);
+        }
+
+        .form-group textarea {
+            resize: vertical;
+            min-height: 120px;
+        }
+
+        .submit-btn {
+            background: #10B981;
+            color: white;
+            padding: 1.2rem;
+            border: none;
+            border-radius: 8px;
+            font-size: 1.1rem;
+            font-weight: 700;
+            cursor: pointer;
+            transition: all 0.3s ease;
+        }
+
+        .submit-btn:hover {
+            background: #059669;
+            transform: translateY(-2px);
+            box-shadow: 0 10px 30px rgba(16, 185, 129, 0.4);
         }
 
         /* Testimonials */
@@ -223,10 +464,11 @@
         }
 
         .testimonial-content {
-            background: #f8fafc;
-            padding: 2rem;
-            border-radius: 10px;
-            box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+            background: linear-gradient(135deg, #F8FAFC 0%, #F1F5F9 100%);
+            padding: 3rem;
+            border-radius: 16px;
+            box-shadow: 0 8px 30px rgba(0,0,0,0.1);
+            border: 1px solid #E2E8F0;
         }
 
         .testimonial-text {
@@ -303,30 +545,34 @@
 
         .pricing-card {
             background: white;
-            border-radius: 10px;
-            padding: 2rem;
+            border-radius: 16px;
+            padding: 2.5rem;
             text-align: center;
-            box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+            box-shadow: 0 8px 30px rgba(0,0,0,0.08);
             position: relative;
-            transition: all 0.3s ease;
+            transition: all 0.4s ease;
+            border: 2px solid #E2E8F0;
         }
 
         .pricing-card:hover {
-            transform: translateY(-5px);
-            box-shadow: 0 8px 25px rgba(0,0,0,0.15);
+            transform: translateY(-10px);
+            box-shadow: 0 20px 50px rgba(59, 130, 246, 0.2);
+            border-color: #3B82F6;
         }
 
         .popular-badge {
             position: absolute;
-            top: -10px;
+            top: -15px;
             left: 50%;
             transform: translateX(-50%);
-            background: #10B981;
+            background: linear-gradient(135deg, #10B981, #059669);
             color: white;
-            padding: 0.5rem 1rem;
-            border-radius: 20px;
-            font-size: 0.8rem;
-            font-weight: 600;
+            padding: 0.6rem 1.5rem;
+            border-radius: 25px;
+            font-size: 0.85rem;
+            font-weight: 700;
+            box-shadow: 0 4px 15px rgba(16, 185, 129, 0.4);
+            letter-spacing: 0.5px;
         }
 
         .pricing-card h3 {
@@ -478,7 +724,8 @@
                 top: 100%;
                 left: 0;
                 width: 100%;
-                background: rgba(30, 58, 138, 0.95);
+                background: white;
+                box-shadow: 0 10px 30px rgba(0,0,0,0.1);
                 flex-direction: column;
                 padding: 1rem 0;
             }
@@ -490,18 +737,46 @@
             .nav-links li {
                 margin: 0.5rem 0;
                 text-align: center;
+                width: 100%;
+            }
+
+            .nav-links a {
+                display: block;
+                padding: 1rem;
+            }
+
+            .nav-cta {
+                margin-left: 0;
+                width: 100%;
+                padding: 0 1rem;
             }
 
             .mobile-menu-toggle {
                 display: block;
             }
 
+            .hero {
+                padding: 120px 0 60px;
+            }
+
             .hero h1 {
-                font-size: 2rem;
+                font-size: 2.2rem;
             }
 
             .hero p {
-                font-size: 1rem;
+                font-size: 1.1rem;
+            }
+
+            .hero-stats {
+                gap: 1.5rem;
+            }
+
+            .stat-number {
+                font-size: 2rem;
+            }
+
+            .contact-container {
+                padding: 2rem 1.5rem;
             }
 
             .features h2,
@@ -569,12 +844,16 @@
 <body>
     <header>
         <nav class="container">
-            <div class="logo">Ciro Finance</div>
+            <div class="logo">
+                <div class="logo-icon"><i class="fas fa-chart-line"></i></div>
+                Ciro Finance
+            </div>
             <ul class="nav-links">
                 <li><a href="#features">Features</a></li>
                 <li><a href="#testimonials">Testimonials</a></li>
                 <li><a href="#pricing">Pricing</a></li>
                 <li><a href="#contact">Contact</a></li>
+                <li class="nav-cta"><a href="#" class="login-btn">Sign In</a></li>
             </ul>
             <div class="mobile-menu-toggle" aria-label="Toggle navigation menu">
                 <i class="fas fa-bars"></i>
@@ -585,36 +864,76 @@
     <main>
         <section class="hero">
             <div class="container hero-content">
-                <h1>Master Your Finances with Ciro Finance</h1>
-                <p>Track expenses, set budgets, and achieve your goals effortlessly</p>
-                <a href="#pricing" class="cta-button">Get Started Free</a>
-                <img src="https://via.placeholder.com/800x400/1E3A8A/FFFFFF?text=Dashboard+Screenshot" alt="Ciro Finance Dashboard Mockup" class="hero-image">
+                <h1>Take Control of Your Financial Future</h1>
+                <p>Smart budgeting, powerful insights, and automated savings—all in one beautiful platform trusted by thousands worldwide</p>
+                <a href="#pricing" class="cta-button">Start Free Today <i class="fas fa-arrow-right"></i></a>
+                <img src="https://via.placeholder.com/900x450/0F172A/FFFFFF?text=Financial+Dashboard" alt="Ciro Finance Dashboard Mockup" class="hero-image">
+                
+                <div class="hero-stats">
+                    <div class="stat-item">
+                        <span class="stat-number">50K+</span>
+                        <span class="stat-label">Active Users</span>
+                    </div>
+                    <div class="stat-item">
+                        <span class="stat-number">$2M+</span>
+                        <span class="stat-label">Money Saved</span>
+                    </div>
+                    <div class="stat-item">
+                        <span class="stat-number">4.9★</span>
+                        <span class="stat-label">User Rating</span>
+                    </div>
+                </div>
+
+                <div class="trust-badges">
+                    <div class="trust-badge">
+                        <i class="fas fa-shield-alt"></i>
+                        <span>Bank-Level Security</span>
+                    </div>
+                    <div class="trust-badge">
+                        <i class="fas fa-lock"></i>
+                        <span>256-bit Encryption</span>
+                    </div>
+                    <div class="trust-badge">
+                        <i class="fas fa-check-circle"></i>
+                        <span>GDPR Compliant</span>
+                    </div>
+                </div>
             </div>
         </section>
 
         <section id="features" class="features">
             <div class="container">
-                <h2>Powerful Features for Smart Finance Management</h2>
+                <h2>Everything You Need to Master Your Money</h2>
                 <div class="features-grid">
                     <div class="feature-card fade-in">
                         <i class="fas fa-wallet feature-icon"></i>
-                        <h3>Budget Tracker</h3>
-                        <p>Set and monitor budgets across different categories with real-time alerts when you're close to exceeding limits.</p>
+                        <h3>Smart Budget Tracking</h3>
+                        <p>Set intelligent budgets across categories with AI-powered spending insights and real-time alerts before you overspend.</p>
                     </div>
                     <div class="feature-card fade-in">
                         <i class="fas fa-chart-line feature-icon"></i>
-                        <h3>Expense Insights</h3>
-                        <p>Get detailed analytics and visualizations of your spending patterns to make informed financial decisions.</p>
+                        <h3>Advanced Analytics</h3>
+                        <p>Beautiful visualizations and detailed reports reveal spending patterns and opportunities to save more money.</p>
                     </div>
                     <div class="feature-card fade-in">
                         <i class="fas fa-bullseye feature-icon"></i>
-                        <h3>Goal Setter</h3>
-                        <p>Define financial goals and track your progress with automated savings suggestions and milestone celebrations.</p>
+                        <h3>Goal Planning</h3>
+                        <p>Set financial milestones and track progress with automated savings recommendations tailored to your lifestyle.</p>
                     </div>
                     <div class="feature-card fade-in">
-                        <i class="fas fa-bell feature-icon"></i>
-                        <h3>Reports & Alerts</h3>
-                        <p>Receive comprehensive reports and customizable alerts to stay on top of your financial health.</p>
+                        <i class="fas fa-mobile-alt feature-icon"></i>
+                        <h3>Mobile First</h3>
+                        <p>Manage finances on-the-go with our award-winning mobile app. iOS and Android, fully synced across devices.</p>
+                    </div>
+                    <div class="feature-card fade-in">
+                        <i class="fas fa-shield-alt feature-icon"></i>
+                        <h3>Bank-Level Security</h3>
+                        <p>Your data is protected with 256-bit encryption and multi-factor authentication. We never sell your information.</p>
+                    </div>
+                    <div class="feature-card fade-in">
+                        <i class="fas fa-sync feature-icon"></i>
+                        <h3>Auto-Sync</h3>
+                        <p>Connect your bank accounts for automatic transaction imports. Always up-to-date, zero manual entry required.</p>
                     </div>
                 </div>
             </div>
@@ -738,6 +1057,35 @@
         </section>
     </main>
 
+    <section id="contact" class="contact">
+        <div class="container">
+            <h2>Get In Touch</h2>
+            <p class="contact-subtitle">Have questions? We'd love to hear from you. Send us a message and we'll respond as soon as possible.</p>
+            
+            <div class="contact-container">
+                <form class="contact-form" id="contact-form">
+                    <div class="form-group">
+                        <label for="name">Your Name</label>
+                        <input type="text" id="name" name="name" placeholder="John Doe" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="email">Email Address</label>
+                        <input type="email" id="email" name="email" placeholder="john@example.com" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="subject">Subject</label>
+                        <input type="text" id="subject" name="subject" placeholder="How can we help?" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="message">Message</label>
+                        <textarea id="message" name="message" placeholder="Your message here..." required></textarea>
+                    </div>
+                    <button type="submit" class="submit-btn">Send Message <i class="fas fa-paper-plane"></i></button>
+                </form>
+            </div>
+        </div>
+    </section>
+
     <footer>
         <div class="container">
             <div class="footer-content">
@@ -747,6 +1095,8 @@
                     <div class="social-icons">
                         <a href="#" aria-label="Follow us on Twitter"><i class="fab fa-twitter"></i></a>
                         <a href="#" aria-label="Connect on LinkedIn"><i class="fab fa-linkedin"></i></a>
+                        <a href="#" aria-label="Like us on Facebook"><i class="fab fa-facebook"></i></a>
+                        <a href="#" aria-label="Follow on Instagram"><i class="fab fa-instagram"></i></a>
                     </div>
                 </div>
                 <div class="footer-section">
@@ -777,7 +1127,7 @@
                 </div>
             </div>
             <div class="copyright">
-                <p>&copy; 2023 Ciro Finance. All rights reserved.</p>
+                <p>&copy; 2026 Ciro Finance. All rights reserved.</p>
             </div>
         </div>
     </footer>
@@ -865,14 +1215,28 @@
         });
 
         // Header background on scroll
+        const header = document.querySelector('header');
         window.addEventListener('scroll', () => {
-            const header = document.querySelector('header');
-            if (window.scrollY > 100) {
-                header.style.background = 'rgba(30, 58, 138, 0.98)';
+            if (window.scrollY > 50) {
+                header.classList.add('scrolled');
             } else {
-                header.style.background = 'rgba(30, 58, 138, 0.95)';
+                header.classList.remove('scrolled');
             }
         });
+
+        // Contact form handling
+        const contactForm = document.getElementById('contact-form');
+        if (contactForm) {
+            contactForm.addEventListener('submit', (e) => {
+                e.preventDefault();
+                const formData = new FormData(contactForm);
+                const name = formData.get('name');
+                
+                // Show success message
+                alert(`Thank you, ${name}! Your message has been received. We'll get back to you within 24 hours.`);
+                contactForm.reset();
+            });
+        }
     </script>
 </body>
 </html>
